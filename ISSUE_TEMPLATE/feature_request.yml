@@ -1,0 +1,193 @@
+name: Feature Request
+description: Suggest a new feature, enhancement or improvement to an existing project.
+title: "[Feature] "
+labels:
+  - enhancement
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for suggesting an improvement to a JC Foundry project.
+
+        Please provide sufficient information to help us understand the problem,
+        evaluate the proposed solution and assess its potential benefits.
+
+        Before submitting, please review our [Support Guidelines](https://github.com/JC-Foundry/.github/blob/main/SUPPORT.md).
+
+        Submitting a feature request does not guarantee its acceptance,
+        implementation or inclusion in a future release.
+
+        Commercial clients should use their established communication channels
+        for commissioned development and client-specific requirements.
+
+        Do not include credentials, personal information, confidential business
+        data or other sensitive information in your request.
+
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Preliminary Checks
+      options:
+        - label: I have searched existing issues for similar requests.
+          required: true
+        - label: I have checked whether this functionality already exists.
+          required: true
+        - label: This request does not contain sensitive or confidential information.
+          required: true
+
+  - type: input
+    id: affected-component
+    attributes:
+      label: Affected Component
+      description: Which application, package, service or feature does this request relate to?
+      placeholder: User management, reporting, navigation, transaction processing...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: request-type
+    attributes:
+      label: Request Type
+      description: Which category best describes your request?
+      options:
+        - New functionality
+        - Enhancement to existing functionality
+        - User interface improvement
+        - User experience improvement
+        - Accessibility improvement
+        - Performance improvement
+        - Third-party integration
+        - Automation
+        - Developer experience
+        - Configuration and customisation
+        - Documentation improvement
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Opportunity
+      description: What problem are you trying to solve, or what opportunity have you identified?
+      placeholder: |
+        Describe the current limitation, inconvenience or missing functionality
+        and explain how it affects you.
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed-solution
+    attributes:
+      label: Proposed Solution
+      description: Describe the functionality or improvement you would like to see.
+      placeholder: |
+        Explain how you envisage the feature working, including any relevant
+        behaviour, interactions or configuration options.
+    validations:
+      required: true
+
+  - type: textarea
+    id: use-cases
+    attributes:
+      label: Use Cases
+      description: Provide practical examples of how this functionality would be used.
+      placeholder: |
+        As a user, I would like to...
+        So that I can...
+    validations:
+      required: true
+
+  - type: dropdown
+    id: benefits
+    attributes:
+      label: Expected Benefits
+      description: Select all benefits that apply to this request.
+      multiple: true
+      options:
+        - Improved usability
+        - Increased productivity
+        - Reduced manual effort
+        - Improved accessibility
+        - Improved performance
+        - Improved reliability
+        - Improved maintainability
+        - Improved compatibility
+        - Greater flexibility
+        - Reduced operational costs
+        - Improved developer experience
+        - New capabilities
+        - Other
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Expected Usage Frequency
+      description: How frequently would you expect to use this functionality?
+      options:
+        - Multiple times per day
+        - Daily
+        - Weekly
+        - Monthly
+        - Occasionally
+        - One-time configuration
+        - Unknown
+
+  - type: textarea
+    id: acceptance-criteria
+    attributes:
+      label: Acceptance Criteria
+      description: What outcomes would indicate that this feature meets your requirements?
+      placeholder: |
+        - Users can...
+        - The application should...
+        - The system must prevent...
+        - Existing functionality continues to...
+
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives Considered
+      description: Have you considered alternative solutions or existing workarounds?
+      placeholder: |
+        Describe any alternative approaches you have considered and why
+        they may not fully address the problem.
+
+  - type: textarea
+    id: compatibility
+    attributes:
+      label: Compatibility and Dependencies
+      description: |
+        Are there any known compatibility requirements, third-party services,
+        integrations or dependencies associated with this request?
+      placeholder: |
+        Include relevant platforms, services, frameworks or other requirements.
+
+  - type: textarea
+    id: supporting-material
+    attributes:
+      label: Supporting Material
+      description: |
+        Attach any relevant screenshots, mock-ups, diagrams or examples.
+        Ensure sensitive and confidential information has been removed.
+      placeholder: Drag and drop files here or provide relevant links.
+
+  - type: textarea
+    id: additional-information
+    attributes:
+      label: Additional Information
+      description: Include any other information that may assist in evaluating this request.
+      placeholder: Additional context, related issues or observations.
+
+  - type: checkboxes
+    id: contribution
+    attributes:
+      label: Contribution
+      description: Would you be interested in contributing towards this feature?
+      options:
+        - label: I am willing to provide further clarification or feedback.
+        - label: I am willing to assist with testing.
+        - label: I am willing to contribute towards implementation.
