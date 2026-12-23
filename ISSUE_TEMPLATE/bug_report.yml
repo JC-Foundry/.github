@@ -1,0 +1,176 @@
+name: Bug Report
+description: Report unexpected behaviour, errors or functionality that is not working as intended.
+title: "[Bug] "
+labels:
+  - bug
+
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for taking the time to report a bug.
+
+        Please provide as much relevant information as possible to help us
+        investigate and reproduce the issue.
+
+        Before submitting, please review our [Support Guidelines](https://github.com/JC-Foundry/.github/blob/main/SUPPORT.md).
+
+        **Security vulnerabilities must be reported privately.**
+        Please refer to our [Security Policy](https://github.com/JC-Foundry/.github/blob/main/SECURITY.md).
+
+        Do not include credentials, personal information, confidential business
+        data or other sensitive information in your report.
+
+  - type: checkboxes
+    id: preliminary-checks
+    attributes:
+      label: Preliminary Checks
+      options:
+        - label: I have searched existing issues for similar reports.
+          required: true
+        - label: This report does not disclose a security vulnerability or sensitive information.
+          required: true
+
+  - type: input
+    id: affected-component
+    attributes:
+      label: Affected Component
+      description: Which application, package, service or feature is affected?
+      placeholder: User authentication, reporting, navigation, transaction processing...
+    validations:
+      required: true
+
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: Provide the affected application or package version, if known.
+      placeholder: 1.0.0, build number or commit reference
+
+  - type: dropdown
+    id: environment
+    attributes:
+      label: Environment
+      description: Where did you encounter the issue?
+      options:
+        - Production
+        - Staging
+        - Development
+        - Local
+        - Other
+        - Unknown
+    validations:
+      required: true
+
+  - type: dropdown
+    id: impact
+    attributes:
+      label: Impact
+      description: How significantly does this issue affect normal usage?
+      options:
+        - Critical - Application or service is unusable
+        - High - Core functionality is unavailable
+        - Medium - Functionality is impaired but a workaround exists
+        - Low - Minor inconvenience or cosmetic issue
+    validations:
+      required: true
+
+  - type: dropdown
+    id: frequency
+    attributes:
+      label: Frequency
+      description: How frequently does the issue occur?
+      options:
+        - Always
+        - Frequently
+        - Occasionally
+        - Rarely
+        - Only observed once
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Provide a clear and concise description of the issue.
+      placeholder: Describe the problem you have encountered.
+    validations:
+      required: true
+
+  - type: textarea
+    id: reproduction
+    attributes:
+      label: Steps to Reproduce
+      description: Explain how the issue can be reproduced, if known.
+      placeholder: |
+        1. Navigate to...
+        2. Select...
+        3. Enter...
+        4. Observe...
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected-behaviour
+    attributes:
+      label: Expected Behaviour
+      description: What should have happened?
+      placeholder: Describe the expected outcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual-behaviour
+    attributes:
+      label: Actual Behaviour
+      description: What happened instead?
+      placeholder: Describe the actual outcome.
+    validations:
+      required: true
+
+  - type: textarea
+    id: system-information
+    attributes:
+      label: System Information
+      description: Provide relevant technical information about your environment.
+      placeholder: |
+        Operating system:
+        Browser and version:
+        Device:
+        Application version:
+        Runtime or framework version:
+        Database provider:
+
+  - type: textarea
+    id: error-logs
+    attributes:
+      label: Error Messages and Logs
+      description: |
+        Include relevant error messages or log extracts.
+        Remove all sensitive information before submitting.
+      placeholder: Paste sanitised error messages or logs here.
+      render: text
+
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots and Recordings
+      description: |
+        Attach any relevant screenshots or recordings that demonstrate the issue.
+        Ensure all sensitive information has been removed or obscured.
+      placeholder: Drag and drop files here.
+
+  - type: textarea
+    id: workaround
+    attributes:
+      label: Known Workaround
+      description: Have you identified a temporary solution?
+      placeholder: Describe any workaround you have discovered.
+
+  - type: textarea
+    id: additional-information
+    attributes:
+      label: Additional Information
+      description: Include any other information that may assist the investigation.
+      placeholder: Additional context, related issues or observations.

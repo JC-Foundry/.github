@@ -1,0 +1,18 @@
+blank_issues_enabled: false
+
+contact_links:
+  - name: Security Vulnerability
+    url: https://github.com/JC-Foundry/.github/blob/main/SECURITY.md
+    about: Report security vulnerabilities privately through our responsible disclosure process.
+
+  - name: Support and Assistance
+    url: https://github.com/JC-Foundry/.github/blob/main/SUPPORT.md
+    about: Find information about technical support, troubleshooting and available assistance.
+
+  - name: Contributing to JC Foundry
+    url: https://github.com/JC-Foundry/.github/blob/main/CONTRIBUTING.md
+    about: Review our contribution guidelines, development standards and pull request requirements.
+
+  - name: Commercial Enquiries
+    url: https://www.jcfoundry.co.uk
+    about: Enquire about software development, website development, hosting and maintenance services.
